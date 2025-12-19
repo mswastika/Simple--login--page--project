@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-box">
+    <h2>Login</h2>
+    <form id="loginForm" onsubmit="validateForm(event)">
+      <div class="input-box">
+        <label>Username</label>
+        <input type="text" id="username" name="username">
+      </div>
+      <div class="input-box">
+        <label>Email</label>
+        <input type="email" id="email" name="email">
+      </div>
+      <div class="input-box">
+        <label>phonenumber</label>
+        <input type="phonenumber" id="phonenumber" name="phonenumber">
+      </div>
+      <div class="input-box">
+        <label>Password</label>
+        <input type="password" id="password" name="password">
+      </div>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
